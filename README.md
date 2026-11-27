@@ -15,7 +15,8 @@ input.csv ──► collect.py ──► dossiers/{id}.json ──► analyze.py
 | --- | --- |
 | `collect.py` | Fetches the homepage, trust/about/privacy/pricing/imprint subpages and DuckDuckGo search results (ownership, breaches, regulators, reviews, end-of-life, leadership). Writes `dossiers/{id}.json`. |
 | `RULES.md` | Evaluation rules and verdict scale; used as the system prompt by `analyze.py`. |
-| `analyze.py` | Sends each dossier to Claude and writes `stackgini-verdicts.csv`. |
+| `analyze.py` | 2-agent Buyer → Auditor pass per product: the Buyer drafts a cited verdict from `RULES.md` and the dossier. |
+| | The Auditor then challenges the draft (ungrounded URLs, unfair downgrades, missed off-site red flags) and writes the final verdict to `stackgini-verdicts.csv`. |
 | `validate.py` | Checks the verdict CSV: header, allowed values, non-empty fields, Green/Red consistency, inline citations, and that every cited URL exists in the dossier. |
 | `run_pipeline.py` | Runs all three steps and stops at the first failure. |
 

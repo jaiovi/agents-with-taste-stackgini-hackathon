@@ -46,6 +46,11 @@ Do not punish surface quirks alone. An outdated website on a massively deployed,
 actively maintained open-source project (continuous releases, credentialed maintainers)
 is a yellow note, not a red flag.
 
+Do not downgrade an established, normally operating market leader from Green to Yellow
+solely for a single PE carve-out or routine CEO transition—note it in yellow_flags as
+buyer context, and reserve Yellow for repeated ownership churn, post-acquisition
+squeezing/layoffs, or active product/licensing friction.
+
 ## Verdict scale (`overall`)
 
 - **Green** – Legitimate, functioning, identifiable vendor; no material risk found.
