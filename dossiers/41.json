@@ -1,0 +1,114 @@
+{
+  "id": "41",
+  "url": "https://product-experience-solutions.com/",
+  "product": "Product Experience Hub (PXHub) - add-on app for the Contentserv PIM (APIs, imports/exports, flow-based integrations, Excel tools for product data)",
+  "vendor": "Product Experience Solutions (essentially a single founder/maintainer; no legal entity or location stated on the homepage)",
+  "collected_at": "2026-11-27T18:04:09+00:00",
+  "homepage": {
+    "url": "https://product-experience-solutions.com/",
+    "final_url": "https://product-experience-solutions.com/",
+    "status": 200,
+    "title": "Product Experience Solutions",
+    "meta_description": "",
+    "headings": [
+      "Product Experience Solutions",
+      "Product Experience Hub (PXHub)",
+      "Try out for free",
+      "Founder",
+      "First customers"
+    ],
+    "text": "Product Experience Solutions Zum Inhalt springen Home Legal Note Home Legal Note Product Experience Solutions Open new possibilities Product Experience Hub (PXHub) Boosts your Contentserv Product Experience to a new level The Product Experience Hub is an external application , which is highly integrated into Contentserv. It automatically fully synchronizes with your Contentserv installation and opens a completely new product experience on accessing your data with pre-aggregation and a powerful engine. The main purpose is to have an easy interface to your products by offering powerful APIs , Exports and Imports . But it offers even more. It is not only about Products. Also Channels and Assets can be fully handled. PXHub offers multiple main components. Huge acceptance in the market More than 60 companies and 20 Contentserv implementation partners are already using PXHub They had been integrating more than 150 different types of external system with PXHub PXHub handles all Integrations from / to Contentserv In the center of integrations there is the Contentserv PXC (PIM + DAM) system. PXHub can integrate any system via Import and Export with its flexible capabilities. Additionally it offers some Contentserv internal enhancements to do efficient Data Transformations as well as On Demand Exports and Excels . The configurable REST API and the Flow Engine are for the typical integration scenarios better integrated and therefore more powerful then the big external ETL tools in the market. The main components are: PXHub Export The only available (configurable) near-real time (JSON) API for Contentserv: Easy: Easy to use and extremely flexible. API approach: Use a central near real-time API instead of building a specific export for every system. Documentation: Automatically generates the up to data schema documentation of your API. Performance: Great Performance to access your up to date product data. No limit: Supports all Contentserv datatypes even those where other standard exports are at the limit. One for all: Export Products as well as Channels or Assets with all the specifics. Complex data models : Automatically embeds all needed related objects (tables, references, files) – if needed even in multiple levels with full control about every single attribute and format. Push approach: Can be also used in a standard push mode to periodically push the latest product data to other systems. Intelligent Delta: PXH Delta Extension also offers also a clever delta detection to return or push only if any of the related objects (also in embedded ones) contain any relevant change. Learn more PXHub Import Importing and distributing your data from one import file into multiple objects within PIM / MAM can not be easier: Configure your import schema, inclusive sub objects; apply transformations and keep full transparency of all your imports with an Import Staging area. Flexibility : All your defined PXH Exports (JSON or Excel) can be directly reimported – just use your export as a template and change some values. Security : You can configure for every object / relation what is allowed to be changed and what is readonly. Visibility : You can use an import staging area where you can optionally review and control all the changes before they finally get imported. See also all previous imports with their changes and errors. Control : In the review process decide for every single object / field whether to import or ignore changes from your users. Consistency : Offers upfront full data type validation with fast response to your importing system. Performance : Great performance as only relevant changes are finally pushed in multiple threads to Contentserv. Independent : Define your own identifier for each object (e.g., ID, External Key, any custom attribute) Clever: Automatically detects /resolves any dependencies: Full folder structures can be created with one JSON (PXH detects all dependencies) New Products and references / table can be created and linked with one JSON Even MAM Assets will be automatically downloaded and exchanged when they are changed Storage: Offers additional storage capabilities to import and enrich products with additional frequent changing content (like stock), which you don’t want to store in your PIM, but need in some of your interfaces. Learn more PXHub Flows The PXHub Flow is an ETL engine, allowing to define processes within PXHub. It enables to build direct integrations to target systems, e.g., for PUSH scenarios. All integrations can be built just within the UI without coding. It enables to build any kind of PUSH scenarios, where all (changed) data is sent to a target system or stored in a storage. PXHub automatically takes care to detect when to push which data. In the UI you can define various nodes, which are triggering some actions, e.g.: Run a PXHub Export Push data to a Webservice Call a Webservice to fetch data Send data to the common Message Queues Receive data from the Message Queues Execute PX"
+  },
+  "subpages": [
+    {
+      "url": "https://product-experience-solutions.com/legal",
+      "final_url": "https://product-experience-solutions.com/legal",
+      "status": 200,
+      "title": "Legal Note – Product Experience Solutions",
+      "text": "Legal Note – Product Experience Solutions Zum Inhalt springen Home Legal Note Home Legal Note Legal Note According to § 5 TMG Product Experience Solutions GmbH Address Bürgermeister-Jakob-Strasse, 1a 85640 Putzbrunn Contact Telephone: +4915155386712 E-Mail: info@product-experience-solutions.com Managing Director : Frank Ipfelkofer Court of Registry Registered at: District Court Munich, HRB 259794 VAT registration number DE338449822 Online Dispute Resolution website of the EU Commission In order for consumers and traders to resolve a dispute out-of-court, the European Commission developed the Online Dispute Resolution Website: www.ec.europa.eu/consumers/odr Legal disclaimer The contents of these pages were prepared with utmost care. Nonetheless, we cannot assume liability for the timeless accuracy and completeness of the information. Our website contains links to external websites. As the contents of these third-party websites are beyond our control, we cannot accept liability for them. Responsibility for the contents of the linked pages is always held by the provider or operator of the pages. Data protection In general, when visiting the website of Product Experience Solutions, no personal data are saved. However, these data can be given on a voluntary basis. No data will be passed on to third parties without your consent. We point out that in regard to unsecured data transmission in the internet (e.g. via email), security cannot be guaranteed. Such data could possibly be accessed by third parties. © 2026 Product Experience Solutions"
+    }
+  ],
+  "search_results": [
+    {
+      "query": "\"Product Experience Solutions\" company owner acquisition",
+      "url": "https://www.linkedin.com/company/product-experience-solutions",
+      "title": "Product Experience Solutions - LinkedIn",
+      "snippet": "Open new possibilities of accessing your product data | Boosts your Contentserv Product eXperience to a new level using the Product eXperience Hub (PXH)"
+    },
+    {
+      "query": "\"Product Experience Solutions\" company owner acquisition",
+      "url": "https://www.crunchbase.com/organization/product-experience-solutions",
+      "title": "Product Experience Solutions - Crunchbase Company Profile ... Product Experience Solutions - Products, Competitors ... SEC.gov | EDGAR Full Text Search",
+      "snippet": "Product Experience Solutions specializes in enhancing the digital product experience through a comprehensive suite of tools and services. The company focuses on improving product experiences, user adoption, and customer feedback by leveraging product analytics and in-app engagements. These tools aim to provide access, transformation, and control of data across various business systems. It was founded in 2020 and is based in Putzbrunn, Germany. Search and access full text of electronic filings for Benco, LLC on SEC 's EDGAR database."
+    },
+    {
+      "query": "\"Product Experience Solutions\" company owner acquisition",
+      "url": "https://product-experience-solutions.com/",
+      "title": "Product Experience Solutions",
+      "snippet": "PXHub offers multiple main components. More than 60 companies and 20 Contentserv implementation partners are already using PXHub. They had been integrating more than 150 different types of external system with PXHub . In the center of integrations there is the Contentserv PXC (PIM + DAM) system."
+    },
+    {
+      "query": "\"Product Experience Solutions\" CEO layoffs",
+      "url": "https://www.cbinsights.com/company/product-experience-solutions",
+      "title": "Product Experience Solutions - Products, Competitors ...",
+      "snippet": "Unsere hervorragenden Implementierungspartner tragen wesentlich zu diesem Erfolg bei. Während wir uns auf die Entwicklung relevanter neuer Lösungen konzentrieren, vertrauen wir das tägliche Projektgeschäft unseren erfahrenen Partnern an\", erklärt Armin Dressler, CEO von Contentserv."
+    },
+    {
+      "query": "\"Product Experience Hub\" reviews",
+      "url": "https://www.greatstartuptools.com/best-product-catalog-software",
+      "title": "Best 8 Product Catalog Software in 2026: Streamline Your Sales",
+      "snippet": "Compare the 8 best product catalog software tools in 2026. Review covers pricing, integrations, ease of use, and free plan availability to help you choose."
+    },
+    {
+      "query": "\"Product Experience Hub\" reviews",
+      "url": "https://hub-llc.com/?slug=stuff",
+      "title": "HUB LLC | AI & eCommerce Automation Partner for Magento, Shopify...",
+      "snippet": "HUB LLC is a USA company with an EU office in Latvia, helping eCommerce companies and Nordic agencies with AI automation, Magento AI integrations, Shopify workflows, AI product enrichment, SEO automation systems and technical AI consulting."
+    },
+    {
+      "query": "\"Product Experience Hub\" reviews",
+      "url": "https://www.centricsoftware.com/en-gb/success-stories/electrolux-group/",
+      "title": "Electrolux Group Unlocks the Power of Product Information with...",
+      "snippet": "The integration capability of Centric PXM is a big plus. We can integrate it with 15 different systems and thus benefit from the advantages of the flexible configuration and user-friendliness of the product experience hub module."
+    },
+    {
+      "query": "\"Product Experience Hub\" reviews",
+      "url": "https://www.linkedin.com/posts/mcleigh_your-european-product-experience-hub-awaits-activity-7369413452961878017-VzTk",
+      "title": "Your European Product Experience Hub Awaits! Syndigo Connect...",
+      "snippet": "Your European Product Experience Hub Awaits! Syndigo Connect Europe is coming to Munich, November 12–13, 2025, at the iconic Allianz Arena. Connect with peers and innovators Explore real-world success stories from brands like Maxeda DIY Group and Ge..."
+    },
+    {
+      "query": "\"Product Experience Hub\" discontinued renamed end of life",
+      "url": "https://www.microfocus.com/lifecycle/",
+      "title": "Product Support Lifecycle | OpenText - Micro Focus",
+      "snippet": "For questions, contact your Renewal Representative. Click on the arrow to the left of the product to view release dates, status and additional product information."
+    },
+    {
+      "query": "\"Product Experience Hub\" discontinued renamed end of life",
+      "url": "https://www.suse.com/lifecycle/",
+      "title": "Product Support Lifecycle | SUSE",
+      "snippet": "SUSE product support lifecycle has guidelines for the availability and level of support during the life of a product under an active maintenance agreement."
+    },
+    {
+      "query": "\"Product Experience Hub\" discontinued renamed end of life",
+      "url": "https://www.pepsico.com/newsroom/press-releases-category",
+      "title": "Press Releases | PepsiCo Newsroom",
+      "snippet": "Access the latest official press releases from PepsiCo, covering product innovations, strategic partnerships, sustainability initiatives, and corporate news."
+    }
+  ],
+  "sources": [
+    "https://product-experience-solutions.com/",
+    "https://product-experience-solutions.com/legal",
+    "https://www.linkedin.com/company/product-experience-solutions",
+    "https://www.crunchbase.com/organization/product-experience-solutions",
+    "https://www.cbinsights.com/company/product-experience-solutions",
+    "https://www.greatstartuptools.com/best-product-catalog-software",
+    "https://hub-llc.com/?slug=stuff",
+    "https://www.centricsoftware.com/en-gb/success-stories/electrolux-group/",
+    "https://www.linkedin.com/posts/mcleigh_your-european-product-experience-hub-awaits-activity-7369413452961878017-VzTk",
+    "https://www.microfocus.com/lifecycle/",
+    "https://www.suse.com/lifecycle/",
+    "https://www.pepsico.com/newsroom/press-releases-category"
+  ],
+  "errors": []
+}

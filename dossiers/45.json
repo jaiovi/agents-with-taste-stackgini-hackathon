@@ -1,0 +1,141 @@
+{
+  "id": "45",
+  "url": "https://www.sap.com/products/artificial-intelligence/joule-work.html",
+  "product": "SAP Joule Work (AI workspace / agent layer across SAP solutions)",
+  "vendor": "SAP",
+  "collected_at": "2026-11-27T18:05:11+00:00",
+  "homepage": {
+    "url": "https://www.sap.com/products/artificial-intelligence/joule-work.html",
+    "final_url": "https://www.sap.com/products/artificial-intelligence/joule-work.html",
+    "status": 200,
+    "title": "Joule Work | SAP Artificial Intelligence",
+    "meta_description": "See how SAP Joule Work uses AI assistants, AI agents, and multi-agent orchestration to optimize workflows and help teams move from goals to outcomes.",
+    "headings": [
+      "Joule Work",
+      "The new UI for AI",
+      "Powered by business context. Built for enterprise AI.",
+      "Reimagine work, wherever it takes you",
+      "Go from intent to outcome",
+      "Conversations",
+      "Spaces",
+      "Develop",
+      "Every answer grounded in how your business works",
+      "SAP is helping companies gain a competitive edge",
+      "Get started",
+      "Resources",
+      "FAQ"
+    ],
+    "text": "Joule Work | SAP Artificial Intelligence Skip to Content Contact Us Contact us Home All products Artificial Intelligence Artificial Intelligence / All products Artificial Intelligence Overview Joule Work Stop navigating apps. Start directing the business. Joule Work is one AI workspace for every team to do their best work. Request a demo Get started The new UI for AI Joule Work is a central workspace where teams across the enterprise can use AI to its fullest. Powered by business context. Built for enterprise AI. Joule Work runs on the most powerful business AI orchestration engine in the industry, backed by a robust, secure, enterprise-ready agent gateway and grounded in the business and data context only SAP Knowledge Graph can deliver. Take the product tour Fast, accurate answers to any business question Sharpen every decision with accurate answers to advanced questions spanning both SAP and non-SAP data and grounded in your business context. Execute reliable workflows at enterprise scale Orchestrate insights, apps, and agents across every domain in real time to drive outcomes at a speed and scale competitors can’t match. Build anything, connect everything Build and deploy agents that work across your entire landscape, with observability and grounding in your business context. Reimagine work, wherever it takes you In addition to the web app, teams can use the desktop app to work faster with local files and applications, and the mobile app to direct complex workflows on the go. Web Build custom agents with confidence and leverage Joule Work across your entire cloud landscape. Explore Joule Work web app Desktop Connect local and cloud environments without compromising on functionality, security, or accuracy. Explore Joule Work desktop app Mobile Unlock agent-driven work and industry-leading business insights on the go, with just your voice. Explore Joule Work mobile app Go from intent to outcome Answer any business question, run end-to-end workflows more autonomously, and confidently build custom agents. See how Conversations looks in the Joule Work interface. Conversations Sharpen every decision with accurate answers to any business question. Ask Joule a question in natural language and get answers drawn from across your SAP and third-party systems. See Joule Work in action in reference to the Spaces element. Spaces Spaces are dynamic workspaces composed in real time to unify insights, apps, and ready-to-use agents in seconds and execute work across every domain. Develop Navigate directly to Joule Studio, SAP’s development solution for building custom Joule agents, apps, and workflows. With an AI-first approach, business users and developers can build solutions in minutes with SAP context and governance built in. Explore Joule Studio Every answer grounded in how your business works Joule Work is powered by SAP Knowledge Graph, a robust enterprise agent gateway, and agentic thinking—working together across your SAP landscape to ground every response in real business context, execute with precision, and scale with your processes. Fully managed by SAP. Agentic thinking: Coordinate AI agents, tools, and business workflows through intelligent orchestration that manages multi-step tasks, connects actions across processes, and helps drive reliable, end-to-end execution. Agent gateway: Joule Work is backed by a secure, enterprise-ready agent gateway that enforces identity, access, and policy controls at runtime. It governs agent communications, tool use, and human oversight to keep AI-driven workflows within your organization’s guardrails. SAP Knowledge Graph: Ground AI in your enterprise context with SAP Knowledge Graph, connecting business data, relationships, and processes to deliver more relevant, accurate, and context-aware outcomes. Explore SAP Knowledge Graph SAP is helping companies gain a competitive edge SAP runs SAP: Proving the Autonomous Enterprise starts with a unified AI engagement layer SAP’s vision for the Autonomous Enterprise is clear: People set direction, and AI executes across business domains. But before asking customers to make that shift, SAP wanted to prove it internally. With the Joule Work capability, SAP has moved from fragmented AI tools to a single, intent-driven workspace where employees, assistants, and agents work together across business processes. Learn how SAP uses SAP BMW: Driving enterprise readiness Joule Work addresses this ambition, and the Early Adopter Care program allows us to evaluate its potential early and contribute to its enterprise readiness. Tobias Mayr, Head of SAP Transformation, BMW Piller Blowers: Empowering employees with enterprise AI Enterprise-ready AI … is one of the biggest challenges in business, and it takes far more than the latest large language models. Reinhausen: Accelerating work with Joule Work We see huge potential in making access to our SAP S/4HANA data significantly easier and faster through natural language. This has the potential to perma"
+  },
+  "subpages": [
+    {
+      "url": "https://www.sap.com/registration/contact.html?pageTitle=Artificial+Intelligence&countryOfOrigin=en_us&refererPagePath=https%3A%2F%2Fwww.sap.com%2Fproducts%2Fartificial-intelligence%2Fjoule-work.html&refererContentPath=%2Fcontent%2Fsapdx%2Fcountries%2Fen_us%2Fproducts%2Fartificial-intelligence%2Fjoule-work&navTitle=Connect+with+SAP&product=c3c3a408-33ea-4c2a-ae6f-05461e76982d&productName=Artificial+Intelligence&topicarea=Solutions",
+      "final_url": "https://www.sap.com/registration/contact.html?pageTitle=Artificial+Intelligence&countryOfOrigin=en_us&refererPagePath=https%3A%2F%2Fwww.sap.com%2Fproducts%2Fartificial-intelligence%2Fjoule-work.html&refererContentPath=%2Fcontent%2Fsapdx%2Fcountries%2Fen_us%2Fproducts%2Fartificial-intelligence%2Fjoule-work&navTitle=Connect+with+SAP&product=c3c3a408-33ea-4c2a-ae6f-05461e76982d&productName=Artificial+Intelligence&topicarea=Solutions",
+      "status": 200,
+      "title": "Connect with SAP",
+      "text": "Connect with SAP Skip to Content Contact Us Contact us Chat now Connect with SAP Whether you’re considering SAP or just want more information, simply fill out the form and we’ll connect you with the right team. Quick links Speak Out at SAP SAP Trust Center SAP Store Mobile apps Industries Find a partner Trials and demos Find services Trending SAP Connect SAP TechEd AI platform Artificial Intelligence RISE with SAP Midsize business solutions Sustainability Partner ecosystem About SAP Company information Worldwide directory Investor Relations Careers News and press Blogs and resources Events Customer stories Newsletter Site information Privacy Terms of use Legal disclosure Copyright Trademark Cookie statement Do not share/sell my personal information © 2026 SAP SE or an SAP affiliate company. All rights reserved."
+    },
+    {
+      "url": "https://www.sap.com/registration/contact.html?navTitle=Connect+with+SAP",
+      "final_url": "https://www.sap.com/registration/contact.html?navTitle=Connect+with+SAP",
+      "status": 200,
+      "title": "Connect with SAP",
+      "text": "Connect with SAP Skip to Content Contact Us Contact us Chat now Connect with SAP Whether you’re considering SAP or just want more information, simply fill out the form and we’ll connect you with the right team. Quick links Speak Out at SAP SAP Trust Center SAP Store Mobile apps Industries Find a partner Trials and demos Find services Trending SAP Connect SAP TechEd AI platform Artificial Intelligence RISE with SAP Midsize business solutions Sustainability Partner ecosystem About SAP Company information Worldwide directory Investor Relations Careers News and press Blogs and resources Events Customer stories Newsletter Site information Privacy Terms of use Legal disclosure Copyright Trademark Cookie statement Do not share/sell my personal information © 2026 SAP SE or an SAP affiliate company. All rights reserved."
+    },
+    {
+      "url": "https://www.sap.com/about/trust-center.html",
+      "final_url": "https://www.sap.com/about/trust-center.html",
+      "status": 200,
+      "title": "SAP Trust Center | Security, Privacy, Cloud Status & More",
+      "text": "SAP Trust Center | Security, Privacy, Cloud Status & More Skip to Content Contact Us Contact us Home About SAP SAP Trust Center / About SAP SAP Trust Center Overview SAP Trust Center With SAP Trust Center, organizations can securely access cloud services, meet compliance goals, and build customer confidence—enabling smooth international operations and stronger business outcomes through trusted data protection. Explore SAP for Me NEW Frontier AI Frequently Asked Questions AI is transforming software security, accelerating flaw detection and remediation. SAP supports this with controls for asset, dependency, and provenance management as part of its supply chain security strategy. Read the FAQ NEW The security risk of legacy on-premises systems Learn how on-premises systems can expose enterprise security risks and how cloud modernization helps organizations achieve new levels of resilience, agility, and efficiency. Learn more NEW ISO/IEC 42001 for AI management systems SAP has achieved certification for ISO/IEC 42001, the first global standard for AI management systems. This reflects our implementation of a structured, independently audited AI management system. Learn more Safeguard your business with proven solutions Built in security powers your success SAP Trust Center is the foundation for protecting your business, offering robust security, compliance, and privacy controls across every layer of your operations. With industry-leading availability, advanced threat detection, and a shared responsibility model, SAP helps organizations minimize risks and stay resilient against evolving threats. Security Explore SAP’s layered defenses for data, people, and operations. Learn more about security Compliance and certifications Access up-to-date certifications and compliance documents easily. Learn more about compliance Data privacy Learn how SAP protects privacy by meeting robust global standards. Learn more about data protection and privacy Cloud service status Check the av"
+    },
+    {
+      "url": "https://www.sap.com/about/company.html",
+      "final_url": "https://www.sap.com/about/company.html",
+      "status": 200,
+      "title": "Company Information | About SAP SE",
+      "text": "Company Information | About SAP SE Skip to Content Contact Us Contact us Home About SAP Company Information / About SAP Company Information Overview Global Company Information With a global network of customers, partners, employees, and thought leaders, SAP helps the world run better and improves people’s lives. SAP Company Information As a global leader in enterprise applications and business AI, SAP stands at the nexus of business and technology. For over 50 years, organizations have trusted SAP to bring out their best by uniting business-critical operations spanning finance, procurement, HR, supply chain, and customer experience. For more details, view the SAP Corporate Fact Sheet 110,000 + employees from 157+ countries. €36.8 billion total revenue (non-IFRS) in FY2025. 300 m+ subscribers in our cloud user base. 100 + development locations worldwide. AAA MSCI ESG rating (Environmental, Social and Governance) Top 5% S&P ESG Score Worldwide location directory Find locations of SAP offices in 130 countries, access specific SAP country and regional Web sites, and learn about SAP Experience Centers. Find an SAP office or regional website Learn about SAP Experience Centers Explore our frequently asked questions What does SAP mean? How do you say SAP? When was SAP started? Learn the answers to these questions and so many more from our frequently asked questions. View the FAQ SAP Integrated Report SAP helps the world run better through an integrated strategy that enables our customers to create positive economic, environmental, and social impact on the world. Our integrated report details our performance and materiality assessment for our sustainable business success. View the SAP Integrated Report Our story What is SAP? Find out what \"SAP\" stands for, what we do, and how we help the world run better and improve people’s lives. Learn more SAP leadership Learn more about SAP SE executives by viewing their photos, bios, and roles. View the SAP SE Executive Board View the S"
+    },
+    {
+      "url": "https://www.sap.com/about/company/office-locations.html",
+      "final_url": "https://www.sap.com/about/company/office-locations.html",
+      "status": 200,
+      "title": "Worldwide Office Locations",
+      "text": "Worldwide Office Locations Skip to Content Contact Us Contact us Home About SAP Company Information Worldwide Office Locations / About SAP / Company Information Worldwide Office Locations Worldwide Office Directory Worldwide Office Directory and Regional Websites No matter where your business operates in the world, SAP is there to help you take advantage of our wide range of software and services designed to fit your needs. Find one of our office locations in more than 78 countries and on most continents. Worldwide Office Directory Americas Argentina Brazil Canada Chile Colombia Costa Rica Mexico Panama Peru Puerto Rico USA Venezuela Europe Albania Austria Azerbaijan Belgium Bosnia and Herzegovina Bulgaria Croatia Cyprus Czech Republic Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Kazakhstan Latvia Lithuania Luxembourg North Macedonia Malta Montenegro Netherlands Norway Poland Portugal Romania Serbia Slovakia Slovenia Spain Sweden Switzerland Turkey Ukraine United Kingdom Middle East and Africa Angola Bahrain Egypt Israel Kenya Kuwait Morocco Namibia Nigeria Oman Pakistan Qatar Saudi Arabia South Africa United Arab Emirates Asia Pacific region Australia China Hong Kong, China India Indonesia Japan Korea Malaysia New Zealand Philippines Singapore Taiwan, China Thailand Vietnam Regional Websites Americas Argentina Bolivia Brasil Canada - English Canada - Français Chile Colombia Costa Rica República Dominicana Ecuador El Salvador Guatemala Honduras Latin America México Panamá Perú Puerto Rico United States Venezuela Europe Albanija Армения Österreich Азербайджан Belgique België Bosna i Hercegovina България СНГ Hrvatska Česká republika Danmark Eesti Suomi France Portugal Грузия Deutschland Ελλάδα και Κύπρος Magyarország Ireland Italia Latvija Lietuva Република Северна Македонија Молдавия Crna Gora Nederland Norge Polska Romania Srbija Slovensko Slovenija España Sverige Schweiz Suisse Türkiye Украина UK Middle East and Africa Africa Angola Bahrain ا"
+    },
+    {
+      "url": "https://news.sap.com/",
+      "final_url": "https://news.sap.com/",
+      "status": 200,
+      "title": "SAP News Center | Company & Customer Stories | Press Room",
+      "text": "SAP News Center | Company & Customer Stories | Press Room Skip to content SAP and planqc Bring Quantum Computing into Business Processes MUNICH — With planqc, SAP can develop directly on real quantum hardware and shorten the path to real-world business applications. Newsbyte by SAP News November 26, 2026 Autonomous Enterprise The beginning of better—where your business can think, adapt, and act like never before Corporate Blog SAP Recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric Enterprises This is the fifth consecutive year SAP is a Leader. Blog by Manoj Swaminathan November 9, 2026 Read the blog Feature Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants by Gunther Rothermel November 27, 2026 Feature Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI by Tim Clark November 27, 2026 Feature AI Is Changing the First Job: Why Youth Employment Belongs on Every Business Agenda by Maximilian Herrmann November 25, 2026 Feature How the Atlas Copco Group Makes Skills Visible Throughout the Organization by Patricia Bueters November 24, 2026 Read more feature stories SAP News SAP and planqc Bring Quantum Computing into Business Processes November 26, 2026 Thomas Saueressig to Leave SAP Executive Board November 17, 2026 SAP Completes Acquisition of TechWolf November 16, 2026 SAP and VFC Open Intelligent Fashion Store November 11, 2026 SAP Expands Collaboration with AstraZeneca to Adopt RISE with SAP and Business AI November 10, 2026 SAP and NTT to Cooperate on Delivering Trusted Sovereign Cloud and SAP Business AI Capabilities October 28, 2026 Visit the Press Room Follow SAP News Get the newsletter Follow us on Bluesky Follow us on LinkedIn Topics Artificial Intelligence Business network Business Technology Platform Cloud Corporate CRM and customer experience Customers Ecosystem Enterprise resource planning Events Financial management Human capital management Industries Inv"
+    }
+  ],
+  "search_results": [
+    {
+      "query": "\"SAP Joule Work\" security breach vulnerability incident",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/understanding-security-in-sap-joule-s-runtime/ba-p/14414450",
+      "title": "Understanding Security in SAP Joule’s Runtime",
+      "snippet": "Jun 9, 2026 · Every time you ask Joule a question, your request passes through multiple layers of security , each one independently verifying, isolating, and constraining what happens. Here's what that journey looks like from the inside."
+    },
+    {
+      "query": "\"SAP Joule Work\" security breach vulnerability incident",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-common-configuration-issues/ba-p/14353180",
+      "title": "SAP Joule – Common Configuration Issues - SAP Community",
+      "snippet": "Mar 20, 2026 · You can report an incident or error through SAP for Me. Ensure that you provide a detailed description of the issue including the steps to reproduce it. Attach any relevant screenshots, logs, or error messages to help with the investigation."
+    },
+    {
+      "query": "\"SAP Joule Work\" security breach vulnerability incident",
+      "url": "https://technicalgyanguru.com/sap-joule-security-governance-guide/",
+      "title": "SAP Joule Security and Governance Guide for Admins",
+      "snippet": "Many organizations rely on security documentation written years before Joule existed. This documentation rarely accounts for conversational data aggregation risks, leaving dangerous gaps that only surface after an incident ."
+    },
+    {
+      "query": "\"SAP Joule Work\" security breach vulnerability incident",
+      "url": "https://www.sap.com/products/artificial-intelligence/joule-work.html",
+      "title": "Joule Work | SAP Artificial Intelligence",
+      "snippet": "Joule Work runs on the most powerful business AI orchestration engine in the industry, backed by a robust, secure, enterprise-ready agent gateway and grounded in the business and data context only SAP Knowledge Graph can deliver."
+    },
+    {
+      "query": "\"SAP Joule Work\" reviews",
+      "url": "https://help.sap.com/docs/joule-work/services/welcome-to-joule-work",
+      "title": "Welcome to Joule Work | SAP Help Portal",
+      "snippet": "Joule Work is a unified workspace where you use conversational AI to access information, organize work, and create custom AI solutions."
+    },
+    {
+      "query": "\"SAP Joule Work\" reviews",
+      "url": "https://sourceforge.net/software/product/SAP-Joule/",
+      "title": "SAP Joule Reviews in 2026 - SourceForge Top Stories SAP UX Update: The New Joule Work Engagement Layer Experiences Joule Work | SAP Artificial Intelligence Joule Work | SAP Architecture Center Joule Work App - App Store SAP Joule: What's in favor? And what's against it? - Arvato",
+      "snippet": "Learn about SAP Joule . Read SAP Joule reviews from real users, and view pricing and features of the AI Copilots software Show more May 14, 2026 · Joule Work provides a convenient entry point to Joule Studio for developers and business users alike, giving them an AI-powered user experience for pro-code and low-code tools. To get a better idea of these experiences, have a look at Joule Work in action: Click on the image to start the video. See how SAP Joule Work uses AI assistants, AI agents, and multi-agent orchestration to optimize workflows and help teams move from goals to outcomes. Nov 18, 2026 · Joule Work is SAP 's AI-powered engagement layer — the product through which users interact with Joule Assistants and Joule Agents across the SAP portfolio and third-party applications. Download Joule Work by SAP SE on the App Store. See screenshots, ratings and reviews , user tips, and more apps like Joule Work . Jul 25, 2024 · Once you start working with SAP Joule , you will soon be convinced. This is because the AI assistant increases the productivity of all users by streamlining workflows and automating repetitive tasks."
+    },
+    {
+      "query": "\"SAP Joule Work\" reviews",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-ux-update-the-new-joule-work-engagement-layer-experiences/ba-p/14396478",
+      "title": "SAP UX Update: The New Joule Work Engagement Layer Experiences",
+      "snippet": "May 14, 2026 · Joule Work provides a convenient entry point to Joule Studio for developers and business users alike, giving them an AI-powered user experience for pro-code and low-code tools. To get a better idea of these experiences, have a look at Joule Work in action: Click on the image to start the video."
+    },
+    {
+      "query": "\"SAP Joule Work\" reviews",
+      "url": "https://architecture.learning.sap.com/docs/ref-arch/bc7811",
+      "title": "Joule Work | SAP Architecture Center",
+      "snippet": "Nov 18, 2026 · Joule Work is SAP 's AI-powered engagement layer — the product through which users interact with Joule Assistants and Joule Agents across the SAP portfolio and third-party applications."
+    }
+  ],
+  "sources": [
+    "https://www.sap.com/products/artificial-intelligence/joule-work.html",
+    "https://www.sap.com/registration/contact.html?pageTitle=Artificial+Intelligence&countryOfOrigin=en_us&refererPagePath=https%3A%2F%2Fwww.sap.com%2Fproducts%2Fartificial-intelligence%2Fjoule-work.html&refererContentPath=%2Fcontent%2Fsapdx%2Fcountries%2Fen_us%2Fproducts%2Fartificial-intelligence%2Fjoule-work&navTitle=Connect+with+SAP&product=c3c3a408-33ea-4c2a-ae6f-05461e76982d&productName=Artificial+Intelligence&topicarea=Solutions",
+    "https://www.sap.com/registration/contact.html?navTitle=Connect+with+SAP",
+    "https://www.sap.com/about/trust-center.html",
+    "https://www.sap.com/about/company.html",
+    "https://www.sap.com/about/company/office-locations.html",
+    "https://news.sap.com/",
+    "https://community.sap.com/t5/technology-blog-posts-by-sap/understanding-security-in-sap-joule-s-runtime/ba-p/14414450",
+    "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-common-configuration-issues/ba-p/14353180",
+    "https://technicalgyanguru.com/sap-joule-security-governance-guide/",
+    "https://help.sap.com/docs/joule-work/services/welcome-to-joule-work",
+    "https://sourceforge.net/software/product/SAP-Joule/",
+    "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-ux-update-the-new-joule-work-engagement-layer-experiences/ba-p/14396478",
+    "https://architecture.learning.sap.com/docs/ref-arch/bc7811"
+  ],
+  "errors": []
+}

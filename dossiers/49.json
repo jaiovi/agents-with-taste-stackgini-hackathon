@@ -1,0 +1,274 @@
+{
+  "id": "49",
+  "url": "https://www.videolan.org/",
+  "product": "VLC media player",
+  "vendor": "VideoLAN (non-profit organisation, France; open-source project)",
+  "collected_at": "2026-11-27T18:06:30+00:00",
+  "homepage": {
+    "url": "https://www.videolan.org/",
+    "final_url": "https://www.videolan.org/",
+    "status": 200,
+    "title": "VLC: Official site - Free multimedia solutions for all OS! - VideoLAN",
+    "meta_description": "VideoLAN is a non-profit organization that develops free and open source multimedia software, including VLC media player, libVLC, x264, dav1d and DVBlast.",
+    "headings": [
+      "VLC media player",
+      "Other projects from VideoLAN",
+      "Help us out!",
+      "News & Updates",
+      "Development Blogs",
+      "Social media Mastodon"
+    ],
+    "text": "VLC: Official site - Free multimedia solutions for all OS! - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. Partners VLC media player VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols. VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files, and various streaming protocols. Download VLC Windows Windows 64bit Windows ARM 64 macOS (Universal) macOS (Apple Silicon) Linux Android Other Systems Version 3.0.24 • Windows • 43 MB Other projects from VideoLAN For Everyone VLC media player VLC is a powerful media player playing most of the media codecs and video formats out there. VLMC VideoLAN Movie Creator is a non-linear editing software for video creation. For Professionals DVBlast DVBlast is a simple and powerful MPEG-2/TS demux and streaming application. multicat multicat is a set of tools designed to easily and efficiently manipulate multicast streams and TS. x264 x264 is a free application for encoding video streams into the H.264/MPEG-4 AVC format. For Developers libdvdcss libdvdnav libdvdpsi libVLC vlc-unity libbluray libaacs libdca biTStream View All Projects Help us out! donate VideoLAN is a non-profit organization. All our costs are met by donations we receive from our users. If you enjoy using a VideoLAN product, please donate to support us. Learn More Contribute VideoLAN is open-source software. This means that if you have the skill and the desire to improve one of our products, your contributions are welcome Learn More Spread the Word We feel that VideoLAN has the best video software available at the best price: free. If you agree please help spread the word about our software. Learn More News & Updates VLC 3.0.24 2026-09-22 VLC 3.0.24 is a major security update, with over 130 security fixes across VLC and its bundled libraries. It upgrades FFmpeg from 4.4 to 8.1.2 and updates 49 third-party libraries. New features include ATRAC decoding, CEA-708 captions in MP4, SRT listener mode and NV12 DirectShow capture on Windows. This release also fixes slow Windows startup when Daylight Saving Time changes and a MIDI playback crash on macOS 26 and later. More details on the release page . Security advisories will be updated a few days after the release. New releases for libbluray and libaacs 2026-07-16 New versions of libbluray (1.5.0) and libaacs (0.12.0) are out. libbluray now exposes HDR10+, Dolby Vision, dynamic range and colour space information as well as chapter names, and brings numerous BD-J improvements, including interactive HAVI components and faster startup. libaacs improves error handling and resilience, and fixes several issues. New releases for libdvdcss and libdvdread 2026-07-15 New releases of libdvdcss (1.6.0) and libdvdread (7.1) have been published today. The biggest features of those releases are related to recordable DVD media (DVD-VR) , including CPRM decryption, continuing the DVD-Audio work of the previous releases, along with improved portability and hardened parsing. dav1d 1.5.4 2026-07-14 A new minor release of dav1d , our AV1 decoder, is out today, focused on optimizations and maintenance. The highlight of this release is RISC-V: the newly optimized functions are between 2.5x and 12x faster than the C code, making decoding at least twice as fast overall on current RISC-V hardware. This release also brings further AArch64 and ARM32 optimizations, support for the Armv9.3-A Guarded Control Stack, an improved threading model and better portability, notably to OS/2. As usual, the source can be found on our GitLab and on our mirrors . dav2d, a new AV2 decoder 2026-05-31 We are pleased to announce dav2d , a small, fast and portable decoder for the new AV2 codec, the successor to AV1 and the latest royalty-free video codec from the Alliance for Open Media. dav2d is the continuation of the work we started with [dav1d](/developers/dav1d.html), our AV1 decoder, and is developed by members of the VideoLAN community under the same BSD-style license. This first version is a feature-complete AVM v15 decoder, supporting 8-bit and 10-bit decoding, with optimizations for x86 (AVX2), ARM (AArch64 NEON) and RISC-V. This is still early work, and our focus remains on correctness, conformance, optimization and platform support. You can find more information in this blog post . More News Development Blogs Social media Mastodon VLC media player VLC VLC for Windows VLC for Mac OS X VLC f"
+  },
+  "subpages": [
+    {
+      "url": "https://www.videolan.org/videolan/",
+      "final_url": "https://www.videolan.org/videolan/",
+      "status": 200,
+      "title": "Free Software and Open Source video streaming solution for every OS! - VideoLAN",
+      "text": "Free Software and Open Source video streaming solution for every OS! - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. VideoLAN The VideoLAN project is led by and composed of a team of volunteers who believe in the power of open source to rock the multimedia world. The VideoLAN non-profit organization The VideoLAN project is supported by the VideoLAN organization, based in France. The VideoLAN non-profit organization has a committee and members that are part of the VideoLAN project. The current board of VideoLAN organization is composed by: President: Jean-Baptiste Kempf Vice President: Konstantin Pavlov Vice President - events: Vibhoothi Treasurer: Thomas Guillem Secretary: Felix Paul Kühne Open Source VideoLAN produces free software for multimedia, released under the General Public License . Hosted projects VideoLAN hosts many open source projects, related to multimedia, including the famous VLC . Check the list of projects . Contribute VideoLAN welcomes all contributions to the project! You can contribute time (development, documentation, packaging, tests, user support, ...), material or even money. See the contribution page for more information. Events We regularly attend computing events, like FOSDEM (Free-software and Open Source Developers European Meeting). We generally come back with some photos and stories . History The project started as a student project at the French École Centrale Paris , in 1996. After a complete rewrite in 1998, it became Open Source, thanks to the agreement of the École Centrale Paris, in 20"
+    },
+    {
+      "url": "https://www.videolan.org/legal.html",
+      "final_url": "https://www.videolan.org/legal.html",
+      "status": 200,
+      "title": "Legal - VideoLAN",
+      "text": "Legal - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. Legal concerns VideoLAN is an organization based in France . Therefore, most of the following page is redacted in French and refers to French law, which is the only one to be applicable to VideoLAN. To help you, some parts are translated in English. However, if in any way, the French and English section show some conflict, the French section will prevail . What are the usage restrictions for VideoLAN software? Short answer: there are none. You can use the software in the way you want (within the boundary of law), for personal, educational, research, military, governmental, professional purpose or any other way… May I redistribute a piece of VideoLAN software? Yes, you may distribute an original or a modified version of a piece of VideoLAN software as long as you comply with its license terms. Most pieces of software from VideoLAN are licensed under the GNU General Public License Version 2 (referred herein as GPL). You will find a license file named COPYING in all our products. Note: You do not need to ask VideoLAN the permission to distribute VideoLAN software! How do I redistribute a piece of VideoLAN software? You should refer to the GPL license to do so, and notably its 3rd paragraph . One of the easiest way to conform to the GPL is to accompany the product you want to distribute with its sources. For example, if you plan to distribute the latest binary version of VLC on a DVD-ROM, you should also include the VLC source code and the source code for the underlying inc"
+    },
+    {
+      "url": "https://www.videolan.org/press/",
+      "final_url": "https://www.videolan.org/press/",
+      "status": 200,
+      "title": "Press center - VideoLAN",
+      "text": "Press center - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. Press Releases from VideoLAN VLC media player for iOS, iPad OS and tvOS version 3.4 2022-05-03 The VideoLAN project and the VideoLAN non-profit are pleased to announce a another large mid cycle release of VLC for iOS, iPadOS and tvOS. More → VideoLAN supports the UNHCR 2022-10-24 VideoLAN is a de-facto pacifist organization and cares about cross-countries cooperations, and believes in the power of knowledge and sharing. War goes against those ideals. As a response Russia's invasion of Ukraine, we decided to financially support the United Nations High Commissioner for Refugees and their work on aiding and protecting forcibly displaced people and communities, in the places where they are necessary. s More → VLC media player for iOS, iPad OS and tvOS version 3.3 2022-03-21 The VideoLAN project and the VideoLAN non-profit are pleased to announce a large mid cycle release of VLC for iOS, iPadOS and tvOS. More → VideoLAN is 20 years old today! 2021-02-01 The VideoLAN project and the VideoLAN non-profit organization are happy to celebrate today the 20th anniversary of the open-sourcing of the project. More → Wikileaks revelations about VLC 2017-03-09 Following the recent revelations from Wikileaks about the use of VLC by the CIA, you can download the official statement from the VideoLAN organization here . More → Announcing VLC for Apple TV 2016-01-12 The VLC team is proud to announce the first port of VLC on the Apple TV! VLC on the Apple TV allows you to get access to"
+    },
+    {
+      "url": "https://www.videolan.org/contact.html",
+      "final_url": "https://www.videolan.org/contact.html",
+      "status": 200,
+      "title": "Contact - VideoLAN",
+      "text": "Contact - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. Contact Before contacting us, please check the FAQ first to be sure that you actually need to contact us! VLC Support For VLC media player user-related questions, please see our Support section . See also our Wiki and our Forum . VLC Development For VLC media player developer questions, please see our Developer section . Press If you are a journalist or a blogger and need answers to questions, please check the press center and use e-mail . In case you write an article about VideoLAN, we would be very glad to have a copy of it to add to our press book. You can send us the article at the postal address . To contact us by e-mail, please write in French, German or English to the address shown below. Legal If you have a question regarding the use of a product, please check the legal FAQ . Any legal document must be sent to the postal address . We do not accept email or fax for legal matters. E-mail VideoLAN does not provide direct support. See Support page instead For other reasons by e-mail, please use videolan@ null videolan.org : NO SUPPORT REQUEST You can write in French, German or English. Remember , we are a volunteer non-profit organization , and we do not offer jobs and cannot sponsor third party events. Postal Address VideoLAN 18, rue Charcot 75013 Paris France Phone The phone will very rarely answer and is strictly NOT for user support: +33 951 11 20 20 You can send faxes to us; except for legal issues, where faxes are not accepted: +33 956 11 20 20 Update Warnin"
+    },
+    {
+      "url": "https://www.videolan.org/news.html",
+      "final_url": "https://www.videolan.org/news.html",
+      "status": 200,
+      "title": "News - VideoLAN",
+      "text": "News - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. News archive VLC 3.0.24 2026-09-22 VLC 3.0.24 is a major security update, with over 130 security fixes across VLC and its bundled libraries. It upgrades FFmpeg from 4.4 to 8.1.2 and updates 49 third-party libraries. New features include ATRAC decoding, CEA-708 captions in MP4, SRT listener mode and NV12 DirectShow capture on Windows. This release also fixes slow Windows startup when Daylight Saving Time changes and a MIDI playback crash on macOS 26 and later. More details on the release page . Security advisories will be updated a few days after the release. New releases for libbluray and libaacs 2026-07-16 New versions of libbluray (1.5.0) and libaacs (0.12.0) are out. libbluray now exposes HDR10+, Dolby Vision, dynamic range and colour space information as well as chapter names, and brings numerous BD-J improvements, including interactive HAVI components and faster startup. libaacs improves error handling and resilience, and fixes several issues. New releases for libdvdcss and libdvdread 2026-07-15 New releases of libdvdcss (1.6.0) and libdvdread (7.1) have been published today. The biggest features of those releases are related to recordable DVD media (DVD-VR) , including CPRM decryption, continuing the DVD-Audio work of the previous releases, along with improved portability and hardened parsing. dav1d 1.5.4 2026-07-14 A new minor release of dav1d , our AV1 decoder, is out today, focused on optimizations and maintenance. The highlight of this release is RISC-V: the ne"
+    },
+    {
+      "url": "https://www.videolan.org/security/",
+      "final_url": "https://www.videolan.org/security/",
+      "status": 200,
+      "title": "Security information - VideoLAN",
+      "text": "Security information - VideoLAN Toggle navigation VideoLAN Team & Organization Consulting Services & Partners Events Legal Press center Contact us VLC Download Features Customize Get Goodies Projects DVBlast x264 x262 x265 multicat dav1d VLC Skin Editor VLC media player libVLC libdvdcss libdvdnav libdvdread libbluray libdvbpsi libaacs libdvbcsa biTStream vlc-unity All Projects Contribute Getting started Donate Report a bug Support donate donate Donate donate donate VideoLAN, a project and a non-profit organization. Security Security contacts Email : security@REMOVE@videolan.org. Please note that signed emails are welcome, and responsible disclosure is very much appreciated. VLC releases Security Bulletins (SB) Those bulletins are related to each VLC release and can be made of multiple security issues, internal and external. 2026 VideoLAN-SB-VLC-324 Multiple vulnerabilities fixed in VLC media player 3.0.24 Details 2025 VideoLAN-SB-VLC-322 Vulnerabilities fixed in VLC media player 3.0.22 Details 2024 VideoLAN-SB-VLC-321 Vulnerability fixed in VLC media player 3.0.21 Details VideoLAN-SB-VLC-iOS-359 Vulnerability fixed in VLC-iOS 3.5.9 Details 2023 VideoLAN-SB-VLC-320 Vulnerability fixed in VLC media player 3.0.20 Details VideoLAN-SB-VLC-319 Vulnerability fixed in VLC media player 3.0.19 Details 2022 VideoLAN-SB-VLC-318 Multiple vulnerabilities fixed in VLC media player 3.0.18 Details 2021 VideoLAN-SB-VLC-313 Multiple vulnerabilities fixed in VLC media player 3.0.13 Details 2020 VideoLAN-SB-VLC-312 Multiple vulnerabilities fixed in VLC media player 3.0.12 Details VideoLAN-SB-VLC-311 Multiple vulnerabilities fixed in VLC media player 3.0.11 Details VideoLAN-SB-VLC-309 Multiple vulnerabilities fixed in VLC media player 3.0.9/3.0.10 Details 2019 VideoLAN-SB-VLC-308 Multiple vulnerabilities fixed in VLC media player 3.0.8 Details VideoLAN security advisories Please note : The VideoLAN project does not issue security advisories for underlying third party libraries. Please re"
+    }
+  ],
+  "search_results": [
+    {
+      "query": "\"VideoLAN\" company owner acquisition",
+      "url": "https://en.wikipedia.org/wiki/VideoLAN",
+      "title": "VideoLAN - Wikipedia",
+      "snippet": "The VLS (standing for VideoLAN Server) project was originally intended to be used as a server for streaming videos. It has since been merged with the VLC project, and use of VLS is not encouraged."
+    },
+    {
+      "query": "\"VideoLAN\" company owner acquisition",
+      "url": "https://zh.wikipedia.org/wiki/VideoLAN",
+      "title": "VideoLAN - 维基百科，自由的百科全书",
+      "snippet": "VideoLAN 是 开发 通过局域网（LAN）播放视频及其他媒体格式的软件的计划。 最初开发了两个媒体 流媒体 程序 Video LAN Client（VLC）及 VideoLAN Server（VLS），然而大部分的VLS功能都逐渐整合進VLC，所以就將VLC改名為 VLC media player。 這個計畫原本是 巴黎中央理工學院 學生的專題計畫，但自从以 GNU通用公共许可协议 发布自由软件之后，这个计划吸引了来自20多个国家的开发团队 [3]。 VLC多媒體播放器（英語： VLC media player）是个 可移植 的，支持多数音视频编码及格式、 DVD 、 VCD 以及各种 协议 流媒体 的多媒体播放器、解码器及串流器。 可通过 网络 串流及传输媒体文件并将其保存为各种格式。"
+    },
+    {
+      "query": "\"VideoLAN\" company owner acquisition",
+      "url": "https://discovery.patsnap.com/company/videolan-technologies/acquisition/",
+      "title": "Videolan Technologies, Inc.:Acquisition,Acquisition Analysis ...",
+      "snippet": "This chart shows the overall Acquisition activity of the company for a given time period...."
+    },
+    {
+      "query": "\"VideoLAN\" company owner acquisition",
+      "url": "https://www.techmonitor.ai/technology/videolan_ceases_trading_after_set_backs",
+      "title": "VIDEOLAN CEASES TRADING AFTER SET-BACKS - Tech Monitor",
+      "snippet": "Jan 20, 1998 · But VideoLAN spent much of 1996 looking for experienced management to run the company. The acquisition of the assets of ImageLink Inc, a supplier of low end videoconferencing systems, brought with it a much needed $10m multi-year product order."
+    },
+    {
+      "query": "\"VideoLAN\" company owner acquisition",
+      "url": "https://www.videolan.org/videolan/partners.html",
+      "title": "Our partners - VideoLAN",
+      "snippet": "VideoLAN , a project and a non-profit organization. The following is a list of individuals and/or companies experienced with multimedia and VideoLAN solutions. You may contact them for professional services to order."
+    },
+    {
+      "query": "\"VideoLAN\" CEO layoffs",
+      "url": "https://www-test.videolan.org/mn/",
+      "title": "VLC: Албан ёсны сайт - Бүх ҮС-д үнэгүй дамжуулгын... - VideoLAN",
+      "snippet": "the VideoLAN community under the same BSD-style license. This first version is a feature-complete AVM v15 decoder, supporting 8-bit and 10-bit decoding, with optimizations for x86..."
+    },
+    {
+      "query": "\"VideoLAN\" CEO layoffs",
+      "url": "https://vlc.cc/ru/tutorials/vlc-keyboard-shortcuts/",
+      "title": "Горячие клавиши VLC: полный список | VLC Fix Guide",
+      "snippet": "This is an unofficial VLC Player guide & resource site. VLC is a trademark of VideoLAN . This site is not affiliated with or endorsed by VideoLAN . All software links direct to official videolan .org..."
+    },
+    {
+      "query": "\"VideoLAN\" CEO layoffs",
+      "url": "https://www.softportal.com/software-8506-kmplayer.html",
+      "title": "KMPlayer - скачать бесплатно KMPlayer 4.2.3.38 / 2026.7.24.12",
+      "snippet": "скачать VLC Media Player ( VideoLAN ) VLC Media Player ( VideoLAN ) 3.0.24. Отличный плеер, для которого не составит особого труда воспроизвести любой медиаконтент...."
+    },
+    {
+      "query": "\"VideoLAN\" CEO layoffs",
+      "url": "https://www.ghacks.net/2025/01/13/vlc-to-add-support-for-offline-ai-subtitles-and-translations/",
+      "title": "VLC AI Subtitles: Status, Download Facts and Workarounds - gHacks",
+      "snippet": "This page tracks what VideoLAN has built, how the feature works, what to watch out for when you search for a download, and the offline workarounds that already produce subtitles for VLC."
+    },
+    {
+      "query": "\"VideoLAN\" lawsuit FTC GDPR fine regulator",
+      "url": "https://www.videolan.org/contribute.html",
+      "title": "Contribute to the project - VideoLAN",
+      "snippet": "VideoLAN , a project and a non-profit organization. How to contribute to VideoLAN . Give time."
+    },
+    {
+      "query": "\"VideoLAN\" lawsuit FTC GDPR fine regulator",
+      "url": "https://www.g2.com/de/products/videolan/reviews?qs=pros-and-cons",
+      "title": "VideoLan Vor- und Nachteile | Was Nutzer mögen & nicht mögen",
+      "snippet": "Entdecken Sie die wichtigsten Vor- und Nachteile sowie die von Nutzern bewerteten Funktionen von VideoLan , basierend auf echten, verifizierten Bewertungen von Teams, die es täglich nutzen. VideoLan Vor- und Nachteile: Top 5 Vorteile und Nachteile."
+    },
+    {
+      "query": "\"VideoLAN\" lawsuit FTC GDPR fine regulator",
+      "url": "https://www.numerama.com/tech/239653-videolan-finalise-une-version-de-vlc-moins-vulnerable-aux-attaques-de-la-cia.html",
+      "title": "VideoLAN finalise une version de VLC moins vulnérable... - Numerama",
+      "snippet": "VideoLAN , qui s'occupe de la conception de VLC, finalise la prochaine mise à jour du logiciel, qui le rendra moins exposé aux attaques de la CIA."
+    },
+    {
+      "query": "\"VideoLAN\" lawsuit FTC GDPR fine regulator",
+      "url": "https://describingwords.io/for/videolan",
+      "title": "0+ Words to Describe Videolan - Adjectives For Videolan",
+      "snippet": "Here are some adjectives for videolan : . You can get the definitions of these videolan adjectives by clicking on them.Hopefully the above generated list of words to describe videolan suits your needs."
+    },
+    {
+      "query": "\"VLC media player\" security breach vulnerability incident",
+      "url": "https://cybersecuritynews.com/multiple-vlc-media-player-vulnerabilities/",
+      "title": "Multiple VLC Media Player Vulnerabilities Allow Attackers to ...",
+      "snippet": "Sep 12, 2026 · Two security vulnerabilities in VLC Media Player allow attackers to corrupt heap memory or disclose sensitive data from a victim’s memory."
+    },
+    {
+      "query": "\"VLC media player\" security breach vulnerability incident",
+      "url": "https://www.videolan.org/security/",
+      "title": "Security information - VideoLAN Vlc Media Player CVEs and Security Vulnerabilities - OpenCVE VLC Media Player Vulnerabilities: CVE-2026-56711 & CVE-2026 ... CVE-2026-73324 - Vulnerability Details - OpenCVE VideoLAN VLC media player Vulnerabilities (Nov 2026) Security Bulletin VLC 3.0.12 - VideoLAN",
+      "snippet": "VideoLAN-SA-1901 1. Buffer overflow in avi demuxer & heap use after free in mkv demuxer Details See full list on videolan.org VideoLAN-SA-1801 1. Heap use after free in avformat demuxer Details See full list on videolan.org VideoLAN-SA-1601 1. Buffer Overflow in Processing QuickTime IMA Files Details See full list on videolan.org VideoLAN-SA-1501 1. Multiple heap and buffer overflows Details See full list on videolan.org VideoLAN-SA-1302 (CVE-2013-1954) 1. Overflow in ASF Demuxer Details VideoLAN-SA-1301 1. Overflow in subtitles decoder Details See full list on videolan.org VideoLAN-SA-1203 (CVE-2012-5470) 1. Overflow in PNG decoder Details VideoLAN-SA-1202 (CVE-2012-1776) 1. Heap overflows in Real RTPS protocol Details VideoLAN-SA-1201 (CVE-2012-1775) 1. Stack overflow in MMS protocol Details See full list on videolan.org VideoLAN-SA-1108 (CVE-2012-0023) 1. Heap corruption in TiVo demuxer. Details VideoLAN-SA-1107 (CVE-2011-3333) 1. NULL dereference in HTTP and RTSP server. Details VideoLAN-SA-1106 (CVE-2011-2588) 1. Heap buffer overflow in AVI demuxer. Details See full list on videolan.org VideoLAN-SA-1007 (CVE-2010-3907) 1. Buffer overflow in Real Media demuxer. Details VideoLAN-SA-1006 1. Stack smashing in SMB/CIFS access. Details VideoLAN-SA-1005 (CVE-2010-3124) 1. DLL preloading vulnerability . Details See full list on videolan.org VideoLAN-SA-0901 1. Stack overflows in VLC demuxers. Details See full list on videolan.org VideoLAN-SA-0811 (CVE-2008-5276) 1. Buffer overflows in VLC Real demuxers. Details VideoLAN-SA-0810 (CVE-2008-5032, CVE-2008-5036) 1. Multiple overflows in VLC demuxers. Details VideoLAN-SA-0809 (CVE-2008-4654, CVE-2008-4686) 1. Buffer overflow in VLC TiVo demuxer. Details See full list on videolan.org Sep 18, 2026 · Explore the latest vulnerabilities and security issues of Vlc Media Player in the CVE database Sep 12, 2026 · Two newly disclosed vulnerabilities in VLC Media Player could let attackers corrupt heap memory or pull sensitive data off a victim’s machine through malicious PNG files and rogue RTSP streams. Here’s how they work and what to do about them. Sep 9, 2026 · Certain VLC media player builds in versions 3.0.0 through 3.0.23 contain a memory‑safety vulnerability that can be reached when processing media from an attacker‑controlled network source. As of 11/26/2026, VLC media player recorded 2 security vulnerabilities in the last 90 days, of which 1 is rated High or Critical. None of these vulnerabilities is actively exploited (KEV) according to CISA's catalog. VLC media player 3.0.12 addresses the issue. All but one of the issues fixed in this version have been reported by Zhen Zhou, NSFOCUS Security Team."
+    },
+    {
+      "query": "\"VLC media player\" security breach vulnerability incident",
+      "url": "https://app.opencve.io/cve/?product=vlc_media_player&vendor=videolan",
+      "title": "Vlc Media Player CVEs and Security Vulnerabilities - OpenCVE",
+      "snippet": "Sep 18, 2026 · Explore the latest vulnerabilities and security issues of Vlc Media Player in the CVE database"
+    },
+    {
+      "query": "\"VLC media player\" security breach vulnerability incident",
+      "url": "https://thecybersecguru.com/news/vlc-media-player-vulnerabilities-cve-2026-56711-cve-2026-73324/",
+      "title": "VLC Media Player Vulnerabilities: CVE-2026-56711 & CVE-2026 ...",
+      "snippet": "Sep 12, 2026 · Two newly disclosed vulnerabilities in VLC Media Player could let attackers corrupt heap memory or pull sensitive data off a victim’s machine through malicious PNG files and rogue RTSP streams. Here’s how they work and what to do about them."
+    },
+    {
+      "query": "\"VLC media player\" security breach vulnerability incident",
+      "url": "https://app.opencve.io/cve/CVE-2026-73324",
+      "title": "CVE-2026-73324 - Vulnerability Details - OpenCVE",
+      "snippet": "Sep 9, 2026 · Certain VLC media player builds in versions 3.0.0 through 3.0.23 contain a memory‑safety vulnerability that can be reached when processing media from an attacker‑controlled network source."
+    },
+    {
+      "query": "\"VLC media player\" reviews",
+      "url": "https://www.saashub.com/compare-vlc-media-player-vs-mediamonkey",
+      "title": "VLC Media Player VS MediaMonkey - compare differences & reviews ?",
+      "snippet": "VLC Media Player is praised for its versatility, open-source nature, cross-platform support, and ability to play a wide variety of media formats without needing additional codecs. It also offers features like streaming, conversion, and extensive subtitle support."
+    },
+    {
+      "query": "\"VLC media player\" reviews",
+      "url": "https://www.tiktok.com/discover/vlc-media-player",
+      "title": "Vlc Media Player | TikTok",
+      "snippet": "Discover the power of VLC Media Player for seamless media playback and file conversion. Explore tips, reviews , and the best practices for using VLC today. Última actualización 2026-08-03."
+    },
+    {
+      "query": "\"VLC media player\" reviews",
+      "url": "https://www.heise.de/tipps-tricks/VLC-Player-Video-schneiden-so-funktioniert-s-4423533.html",
+      "title": "VLC Player : Video schneiden - so funktioniert's | heise online",
+      "snippet": "Der VLC Media Player ist aufgrund seiner hohen Kompatibilität mit unterschiedlichsten Videoformaten sehr beliebt. Darüber hinaus bietet VLC Funktionen zum Konvertieren von Videos, um Sie anderweitig verwenden zu können."
+    },
+    {
+      "query": "\"VLC media player\" reviews",
+      "url": "https://www.youtube.com/watch?v=od_LCNdqIZk",
+      "title": "How To Enable Or Disable Always On Top In The VLC Media Player",
+      "snippet": "How To Enable Or Disable Always On Top In The VLC Media Player | PC TutorialMaster VLC Media Player with this quick and easy tutorial!"
+    },
+    {
+      "query": "\"VLC media player\" reviews",
+      "url": "https://videobyte.de/play-blu-ray-with-vlc/",
+      "title": "VLC Blu-ray abspielen: Schritt-für-Schritt-Anleitung (2026)",
+      "snippet": "Auf einen Blick (Update 2026): VLC Media Player benötigt für Blu-rays die manuelle Installation von KEYDB.cfg und libaacs.dll. Unsere aktuellen Tests zeigen: Da diese Bibliotheken selten aktualisiert werden, scheitert VLC oft an neuen Discs mit AACS V70+."
+    },
+    {
+      "query": "\"VLC media player\" discontinued renamed end of life",
+      "url": "https://en.wikipedia.org/wiki/VLC_media_player",
+      "title": "VLC media player - Wikipedia",
+      "snippet": "VLC used to stand for \"VideoLAN Client\" when VLC was a meant to be used in conjunction with VideoLAN server. It was intended to … Read more"
+    },
+    {
+      "query": "\"VLC media player\" discontinued renamed end of life",
+      "url": "https://www.videolan.org/vlc/",
+      "title": "Official download of VLC media player , the best Open Source player",
+      "snippet": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, … Read more"
+    },
+    {
+      "query": "\"VLC media player\" discontinued renamed end of life",
+      "url": "https://www.videolan.org/vlc/download-windows.html",
+      "title": "Download official VLC media player for Windows - VideoLAN",
+      "snippet": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, … Read more"
+    },
+    {
+      "query": "\"VLC media player\" discontinued renamed end of life",
+      "url": "https://apps.microsoft.com/detail/xpdm1zw6815mqm",
+      "title": "VLC - Download and install on Windows | Microsoft Store",
+      "snippet": "VLC media player (previously the VideoLAN Client and commonly known as simply VLC) is a free and open-source, portable, cross … Read more"
+    },
+    {
+      "query": "\"VLC media player\" discontinued renamed end of life",
+      "url": "https://vlc-media-player.en.softonic.com/",
+      "title": "VLC media player - Download",
+      "snippet": "3 days ago · VLC Media Player is a free and open source cross-platform multimedia player and framework that delivers dependable … Read more"
+    }
+  ],
+  "sources": [
+    "https://www.videolan.org/",
+    "https://www.videolan.org/videolan/",
+    "https://www.videolan.org/legal.html",
+    "https://www.videolan.org/press/",
+    "https://www.videolan.org/contact.html",
+    "https://www.videolan.org/news.html",
+    "https://www.videolan.org/security/",
+    "https://en.wikipedia.org/wiki/VideoLAN",
+    "https://zh.wikipedia.org/wiki/VideoLAN",
+    "https://discovery.patsnap.com/company/videolan-technologies/acquisition/",
+    "https://www.techmonitor.ai/technology/videolan_ceases_trading_after_set_backs",
+    "https://www.videolan.org/videolan/partners.html",
+    "https://www-test.videolan.org/mn/",
+    "https://vlc.cc/ru/tutorials/vlc-keyboard-shortcuts/",
+    "https://www.softportal.com/software-8506-kmplayer.html",
+    "https://www.ghacks.net/2025/01/13/vlc-to-add-support-for-offline-ai-subtitles-and-translations/",
+    "https://www.videolan.org/contribute.html",
+    "https://www.g2.com/de/products/videolan/reviews?qs=pros-and-cons",
+    "https://www.numerama.com/tech/239653-videolan-finalise-une-version-de-vlc-moins-vulnerable-aux-attaques-de-la-cia.html",
+    "https://describingwords.io/for/videolan",
+    "https://cybersecuritynews.com/multiple-vlc-media-player-vulnerabilities/",
+    "https://app.opencve.io/cve/?product=vlc_media_player&vendor=videolan",
+    "https://thecybersecguru.com/news/vlc-media-player-vulnerabilities-cve-2026-56711-cve-2026-73324/",
+    "https://app.opencve.io/cve/CVE-2026-73324",
+    "https://www.saashub.com/compare-vlc-media-player-vs-mediamonkey",
+    "https://www.tiktok.com/discover/vlc-media-player",
+    "https://www.heise.de/tipps-tricks/VLC-Player-Video-schneiden-so-funktioniert-s-4423533.html",
+    "https://www.youtube.com/watch?v=od_LCNdqIZk",
+    "https://videobyte.de/play-blu-ray-with-vlc/",
+    "https://en.wikipedia.org/wiki/VLC_media_player",
+    "https://www.videolan.org/vlc/",
+    "https://www.videolan.org/vlc/download-windows.html",
+    "https://apps.microsoft.com/detail/xpdm1zw6815mqm",
+    "https://vlc-media-player.en.softonic.com/"
+  ],
+  "errors": []
+}

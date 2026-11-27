@@ -1,0 +1,184 @@
+{
+  "id": "44",
+  "url": "https://www.voidtools.com/",
+  "product": "Everything (instant file name search for Windows)",
+  "vendor": "voidtools (David Carpenter, single developer)",
+  "collected_at": "2026-11-27T18:04:56+00:00",
+  "homepage": {
+    "url": "https://www.voidtools.com/",
+    "final_url": "https://www.voidtools.com/",
+    "status": 200,
+    "title": "voidtools",
+    "meta_description": "",
+    "headings": [
+      "Everything",
+      "Download Everything 1.4.1.1032",
+      "Download Everything 1.5.0.1424b Beta"
+    ],
+    "text": "voidtools Home Downloads FAQ Support Forums Donate Contact Everything Locate files and folders by name instantly. Small installation file Clean and simple user interface Quick filename indexing Quick searching Minimal resource usage Real-time updating More... Download Everything 1.4.1.1032 Download Installer Download Installer 64-bit Download Portable ZIP Download Portable ZIP 64-bit Download Lite Installer Download Lite Installer 64-bit What's New Changes Older Versions License SHA256 Supported Languages Help Download Everything 1.5.0.1424b Beta Download Installer 64-bit Download Portable ZIP 64-bit What's New 1.5a Upgrade Guide Changes License SHA256 Supported Languages Help About voidtools (Default Theme) Dark Theme Light Theme English (Australia) English (United Kingdom) English (United States) Español (España) Español (Venezuela) עברית (Israel) 한국어 (대한민국) Русский (Россия) Türkçe (Türkiye) Oʻzbekcha (Oʻzbekiston) 简体中文 (中国) Go © 2026 voidtools - Privacy"
+  },
+  "subpages": [
+    {
+      "url": "https://www.voidtools.com/contact/",
+      "final_url": "https://www.voidtools.com/contact/",
+      "status": 200,
+      "title": "Contact - voidtools",
+      "text": "Contact - voidtools Home Downloads FAQ Support Forums Donate Contact Contact voidtools Email David Carpenter (Developer of \"Everything\") david.carpenter@voidtools.com Please feel free to reach out with any support questions or general inquiries. I personally respond to all emails. Send David Carpenter a Message Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Email (optional): Message: Emai"
+    },
+    {
+      "url": "https://www.voidtools.com/about/",
+      "final_url": "https://www.voidtools.com/about/",
+      "status": 200,
+      "title": "About voidtools - voidtools",
+      "text": "About voidtools - voidtools Home Downloads FAQ Support Forums Donate Contact About voidtools voidtools is an Australian software company. Founded and run by David Carpenter . voidtools.com is the official website for the Windows Desktop Search Engine: \"Everything\". voidtools PTY LTD ACN: 624373397 ABN: 14624373397 Awards List of awards About voidtools (Default Theme) Dark Theme Light Theme English (Australia) English (United Kingdom) English (United States) Español (España) Español (Venezuela) עברית (Israel) 한국어 (대한민국) Русский (Россия) Türkçe (Türkiye) Oʻzbekcha (Oʻzbekiston) 简体中文 (中国) Go © 2026 voidtools - Privacy"
+    },
+    {
+      "url": "https://www.voidtools.com/privacy/",
+      "final_url": "https://www.voidtools.com/privacy/",
+      "status": 200,
+      "title": "Privacy - voidtools",
+      "text": "Privacy - voidtools Home Downloads FAQ Support Forums Donate Contact Privacy Visiting voidtools.com Your Internet Protocol (IP) address, page request and browser type is logged when you visit voidtools.com Information is kept for the current and previous month. Cookies may be used to uniquely identify your browser when visiting the forums. Creating a forum account Your Internet Protocol (IP) address is recorded when creating a forum account. Your IP is checked with stopforumspam to prevent spam. \"Everything\" Client The \"Everything\" client stores a cache of all file and folder names. This information is stored locally in the Everything.db file and is not sent anywhere remotely. The \"Everything\" client stores run history by default. Run history can be disabled from Tools -> Options -> History. This information is stored locally in the RunHistory.csv file and is not sent anywhere remotely. The \"Everything\" client stores search history if enabled. Search history can be disabled from Tools -> Options -> History. This information is stored locally in the SearchHistory.csv file and is not sent anywhere remotely. The \"Everything\" client may store other personal information in the Everything.ini or ETP/FTP/HTTP logs. This information is stored locally and is not sent anywhere remotely. Update notifications The following information is logged by voidtools.com, if you have enabled Check for updates on startup Your IP address Version of \"Everything\" you are currently running Information is kept for the current and previous month. ETP/FTP/HTTP Servers Starting a HTTP/FTP/ETP server may provide users with undesired access to private information. Windows will block these servers from remote access with the default firewall settings. The following information may be accessed by a user if an ETP/FTP/HTTP server is started: Your IP address Any file or folder \"Everything\" has indexed. Spyware, Adware and Malware \"Everything\" does not contain any spyware, adware or malware. Security Po"
+    }
+  ],
+  "search_results": [
+    {
+      "query": "\"voidtools\" company owner acquisition",
+      "url": "https://en.wikipedia.org/wiki/Everything_(software)",
+      "title": "Everything (software) - Wikipedia",
+      "snippet": "Everything is a freeware desktop search utility for Windows that can rapidly find files and folders by name. While the binaries are licensed under a permissive licence identical to the MIT License, [3] it is not open-source."
+    },
+    {
+      "query": "\"voidtools\" company owner acquisition",
+      "url": "https://www.voidtools.com/en-us/about/",
+      "title": "About voidtools - voidtools",
+      "snippet": "voidtools is an Australian software company. Founded and run by David Carpenter. voidtools .com is the official website for the Windows Desktop Search Engine: \"Everything\". voidtools PTY LTD. ACN: 624373397. ABN: 14624373397."
+    },
+    {
+      "query": "\"voidtools\" company owner acquisition",
+      "url": "https://www.crunchbase.com/organization/voidtools",
+      "title": "Voidtools - Crunchbase Company Profile & Funding",
+      "snippet": "Explore a company 's products and services to assess its market position, identify relevant prospects, and tailor your outreach. Understand the business. Anticipate its next move. Access current growth and the factors behind it. Explore future growth potential with AI-powered predictions."
+    },
+    {
+      "query": "\"voidtools\" CEO layoffs",
+      "url": "https://www.voidtools.com/",
+      "title": "voidtools",
+      "snippet": "About voidtools . (Default Theme) Dark Theme Light Theme."
+    },
+    {
+      "query": "\"voidtools\" CEO layoffs",
+      "url": "https://www.heise.de/download/developer/voidtools",
+      "title": "Software von voidtools | heise Download",
+      "snippet": "Übersicht über Software & Apps von voidtools . Alle Downloads sicher virengeprüft. Alles zum Entwickler voidtools bei heise Download."
+    },
+    {
+      "query": "\"voidtools\" CEO layoffs",
+      "url": "https://voidtools.software/",
+      "title": "VoidTools | Your Windows, handled.",
+      "snippet": "VoidTools brings Windows maintenance, diagnostics, Lua tooling and everyday technical utilities together in one desktop application. Which versions of Windows are supported?"
+    },
+    {
+      "query": "\"voidtools\" CEO layoffs",
+      "url": "https://github.com/voidtools/ES/releases",
+      "title": "Releases · voidtools /ES · GitHub",
+      "snippet": "Everything Command Line Interface. Contribute to voidtools /ES development by creating an account on GitHub."
+    },
+    {
+      "query": "\"voidtools\" CEO layoffs",
+      "url": "https://www.groovypost.com/reviews/freeware-everything-voidtools/",
+      "title": "Freeware Tools: Everything by Voidtools",
+      "snippet": "As a replacement for the search feature in Windows, try out Everything from Voidtools . It’s a simple, free utility that’s very powerful."
+    },
+    {
+      "query": "\"voidtools\" lawsuit FTC GDPR fine regulator",
+      "url": "https://forums.majorgeeks.com/threads/severe-problem-with-everything-from-voidtools.293364/",
+      "title": "SEVERE problem with Everything from voidtools | MajorGeeks.Com...",
+      "snippet": "I wouldn't know how to check. Everything's been working fine the last year or so, and I haven't changed any security programs or settings. This problem only started about an hour ago."
+    },
+    {
+      "query": "\"voidtools\" lawsuit FTC GDPR fine regulator",
+      "url": "https://www.tiktok.com/discover/voidtools-everything-bitrate",
+      "title": "Voidtools Everything Bitrate | TikTok",
+      "snippet": "Explore the best tools to optimize your PC with Voidtools Everything, enhancing performance for gamers and tech enthusiasts alike! Last updated 2026-07-20."
+    },
+    {
+      "query": "\"voidtools\" lawsuit FTC GDPR fine regulator",
+      "url": "https://www.valtersit.com/vendors/voidtools",
+      "title": "Voidtools — Security Dossier | Valters IT Hub",
+      "snippet": "Voidtools has 1 tracked CVEs. Trust score: A. 0% patched. Real-time security intelligence."
+    },
+    {
+      "query": "\"Everything\" security breach vulnerability incident",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/security-stuff-happens-where-do-you-go-from-here-",
+      "title": "Security Stuff Happens: Where Do You Go From Here?",
+      "snippet": "After a security incident , it can be easy to forget about our defenses against everything else, but set up a system to make sure this doesn't happen. Ensure you're monitoring for additional nefarious activities."
+    },
+    {
+      "query": "\"Everything\" security breach vulnerability incident",
+      "url": "https://gbhackers.com/critical-red-hat-quay-vulnerability/",
+      "title": "Critical Red Hat Quay Vulnerability Allows Hackers to Hijack Private...",
+      "snippet": "Red Hat has announced a critical vulnerability in Red Hat Quay that may allow unauthenticated attackers to take over a registry’s signing key, thereby gaining control over private container images.Today’s Cyber security operations center (CSOC) should have everything ..."
+    },
+    {
+      "query": "\"Everything\" security breach vulnerability incident",
+      "url": "https://www.youtube.com/watch?v=7TCkO0H-JTs",
+      "title": "The Lost FNAF Characters That Change EVERYTHING ( Security ...)",
+      "snippet": "FNAF Security Breach RUIN introduce some cool elements that are touching on the future and past of the FNAF timeline."
+    },
+    {
+      "query": "\"Everything\" reviews",
+      "url": "https://en.wikipedia.org/wiki/Everything",
+      "title": "Everything - Wikipedia",
+      "snippet": "Everything, every-thing, or every thing, is all that exists. [1] As this encompasses the totality of things relevant to some subject …"
+    },
+    {
+      "query": "\"Everything\" reviews",
+      "url": "https://everything.en.softonic.com/",
+      "title": "Everything - Download",
+      "snippet": "Nov 11, 2026 · Everything uses minimal system resources, running with little RAM or disk space usage. The user-friendly interface …"
+    },
+    {
+      "query": "\"Everything\" reviews",
+      "url": "https://github.com/HeyPuter/everything",
+      "title": "GitHub - HeyPuter/ everything : We're rebuilding and open-sourcing the ...",
+      "snippet": "The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop …"
+    },
+    {
+      "query": "\"Everything\" reviews",
+      "url": "https://www.heise.de/download/product/everything-60075",
+      "title": "Everything - Gratis-Download von heise.de",
+      "snippet": "Jul 20, 2026 · Everything ist eine kostenlose Suchmaschine für Windows, die Dateien und Ordner anhand ihrer Namen lokalisiert."
+    },
+    {
+      "query": "\"Everything\" discontinued renamed end of life",
+      "url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026",
+      "title": "Ending Support in 2026 - Microsoft Lifecycle | Microsoft Learn Home | endoflife.date End of Life Dates – end-of-life.org Microsoft Is Shutting Down To Do in 2027, Leaving Users ... Everything 64 renamed? - voidtools forum",
+      "snippet": "Please go here to search for your product's lifecycle. The following list represents products retiring or reaching the end of support in 2026. Upon retirement or end of support, there will be no new security updates, non-security updates, free or paid assisted support options or online technical content updates. Go here to learn about Fixed and Modern Lifecycle policies and service packs. See full list on learn.microsoft.com The following product versions, governed by the Modern Policy, will end support in 2026. See full list on learn.microsoft.com The following products and releases, governed by the Fixed Policy, will end support in 2026. See full list on learn.microsoft.com The following products will be moving from Mainstream to Extended Support in 2026. Extended Support includes security updates at no cost, and paid non-security updates and support. Additionally, Microsoft will not accept requests for design changes or new features during the Extended Support phase. See full list on learn.microsoft.com Below is a list of additional Azure updates, including API, SDK and tools, and feature changes. Go here for more information: Azure updates | Microsoft Azure See full list on learn.microsoft.com Check end - of-life , support schedule, and release timelines for more than 380+ products at one place. 1 day ago · End of life dates and support status for software and hardware, plus the CVEs each EOL software version has missed. Nov 19, 2026 · Microsoft is retiring To Do in 2027, but Planner won't transfer your existing lists or offer several familiar features. With the change of the name of Everything64 .exe to Everything.exe I was 'unable' to update the program until I repeated the update a couple of times after the first time and then delved deeper into what was going on."
+    }
+  ],
+  "sources": [
+    "https://www.voidtools.com/",
+    "https://www.voidtools.com/contact/",
+    "https://www.voidtools.com/about/",
+    "https://www.voidtools.com/privacy/",
+    "https://en.wikipedia.org/wiki/Everything_(software)",
+    "https://www.voidtools.com/en-us/about/",
+    "https://www.crunchbase.com/organization/voidtools",
+    "https://www.heise.de/download/developer/voidtools",
+    "https://voidtools.software/",
+    "https://github.com/voidtools/ES/releases",
+    "https://www.groovypost.com/reviews/freeware-everything-voidtools/",
+    "https://forums.majorgeeks.com/threads/severe-problem-with-everything-from-voidtools.293364/",
+    "https://www.tiktok.com/discover/voidtools-everything-bitrate",
+    "https://www.valtersit.com/vendors/voidtools",
+    "https://www.darkreading.com/vulnerabilities-threats/security-stuff-happens-where-do-you-go-from-here-",
+    "https://gbhackers.com/critical-red-hat-quay-vulnerability/",
+    "https://www.youtube.com/watch?v=7TCkO0H-JTs",
+    "https://en.wikipedia.org/wiki/Everything",
+    "https://everything.en.softonic.com/",
+    "https://github.com/HeyPuter/everything",
+    "https://www.heise.de/download/product/everything-60075",
+    "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+  ],
+  "errors": []
+}
